@@ -1,0 +1,5 @@
+= Introduction
+
+This project contains a rudimentary, in-process implementation of the https://github.com/Terracotta-OSS/terracotta-apis[Terracotta API].  It is intended to be used for testing of new entities and services, prior to testing within a multi-process Terracotta server, as a way to speed the initial steps of development, testing, and debugging.
+
+It depends on the https://github.com/Terracotta-OSS/terracotta-apis[Terracotta-apis] project, for the API, and the https://github.com/Terracotta-OSS/galvan[Galvan] project, for testing interfaces.
